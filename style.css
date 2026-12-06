@@ -1,1 +1,44 @@
+/* Light - خفيف */
+@font-face {
+  font-family: 'Thmanyah';
+  src: url('./thmanyahserifdisplay-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
 
+/* Regular - عادي */
+@font-face {
+  font-family: 'Thmanyah';
+  src: url('./thmanyahserifdisplay-Medium.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Medium - متوسط */
+@font-face {
+  font-family: 'Thmanyah';
+  src: url('./thmanyahserifdisplay-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold - عريض */
+@font-face {
+  font-family: 'Thmanyah';
+  src: url('.thmanyahserifdisplay-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Black - أسود / عريض جداً */
+@font-face {
+  font-family: 'Thmanyah';
+  src: url('./thmanyahserifdisplay-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
